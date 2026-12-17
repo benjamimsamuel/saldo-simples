@@ -11,7 +11,7 @@ Aplicação web individual para acompanhar as finanças pessoais no computador. 
 
 ## Integrantes
 
-Projeto individual de **Benjamim Samuel Rodrigues** ([@benjamimsamuel](https://github.com/benjamimsamuel)).
+Projeto individual de **Benjamim Samuel Rodrigues Camurça** ([@benjamimsamuel](https://github.com/benjamimsamuel)).
 
 ## Tecnologias utilizadas
 
