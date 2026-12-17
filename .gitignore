@@ -1,0 +1,12 @@
+/vendor/
+.env
+.env.*
+!.env.example
+/database/*.sqlite*
+/bootstrap/cache/*.php
+/storage/*.key
+/public/storage
+*.log
+.idea/
+.vscode/
+.DS_Store

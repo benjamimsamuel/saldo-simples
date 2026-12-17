@@ -1,0 +1,18 @@
+{
+    "name": "benjamimsamuel/saldo-simples",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "ext-pdo_sqlite": "*",
+        "laravel/framework": "^13.0"
+    },
+    "autoload": {"psr-4": {"App\\": "app/"}},
+    "scripts": {
+        "setup-local": [
+            "@php setup.php",
+            "@php artisan migrate --force"
+        ],
+        "test": "@php tests/fluxo.php"
+    },
+    "config": {"platform": {"php": "8.3.0"}, "sort-packages": true}
+}
